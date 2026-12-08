@@ -3,7 +3,6 @@ class StructureError(Exception):
 
 class EmptyStack(StructureError):
     '''Operation on an empty stack'''
-    pass
 
 
 class GeneratorError(Exception):
@@ -11,4 +10,3 @@ class GeneratorError(Exception):
 
 class NegativeSize(GeneratorError):
     '''Negative list size'''
-    pass

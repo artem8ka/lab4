@@ -1,6 +1,6 @@
 import pytest
 
-from algorithmic_package.sorting import insertion_sort, heap_sort
+from algorithmic_package.sorting import heap_sort, insertion_sort
 
 
 @pytest.mark.parametrize("func", [insertion_sort, heap_sort])

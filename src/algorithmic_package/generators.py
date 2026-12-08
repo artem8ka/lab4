@@ -1,4 +1,5 @@
 import random
+
 from algorithmic_package.errors import NegativeSize
 
 

@@ -1,7 +1,7 @@
 import pytest
 
-from algorithmic_package.structures import Stack
 from algorithmic_package.errors import EmptyStack
+from algorithmic_package.structures import Stack
 
 
 def test_empty_stack():

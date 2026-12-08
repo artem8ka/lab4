@@ -1,10 +1,15 @@
 import csv
-from time import perf_counter
 from statistics import median
+from time import perf_counter
 
-from algorithmic_package.sorting import insertion_sort, heap_sort
-from algorithmic_package.generators import generate_random, generate_sorted, \
-    generate_reversed, generate_almost_sorted, generate_duplicates
+from algorithmic_package.generators import (
+    generate_almost_sorted,
+    generate_duplicates,
+    generate_random,
+    generate_reversed,
+    generate_sorted,
+)
+from algorithmic_package.sorting import heap_sort, insertion_sort
 
 
 def measure_time(sort_func, data: list, repeats: int = 5) -> float:
@@ -15,7 +20,7 @@ def measure_time(sort_func, data: list, repeats: int = 5) -> float:
         data_copy = data.copy()
 
         start = perf_counter()
-        result = sort_func(data_copy)
+        sort_func(data_copy)
         end = perf_counter()
 
         times.append((end - start) * 1000)

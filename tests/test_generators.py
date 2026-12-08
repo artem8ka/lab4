@@ -1,9 +1,13 @@
 import pytest
 
 from algorithmic_package.errors import NegativeSize
-from algorithmic_package.generators import generate_random, generate_sorted, \
-generate_reversed, generate_almost_sorted, generate_duplicates
-
+from algorithmic_package.generators import (
+    generate_almost_sorted,
+    generate_duplicates,
+    generate_random,
+    generate_reversed,
+    generate_sorted,
+)
 
 generators = [generate_random, generate_sorted, generate_reversed,
               generate_almost_sorted, generate_duplicates]

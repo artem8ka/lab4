@@ -1,6 +1,7 @@
 import pytest
 
-from algorithmic_package.recurrence import gcd_recursive, gcd_iterative
+from algorithmic_package.recurrence import gcd_iterative, gcd_recursive
+
 
 @pytest.mark.parametrize("func", [gcd_recursive, gcd_iterative])
 @pytest.mark.parametrize("a, b, expected", [
